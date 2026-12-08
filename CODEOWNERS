@@ -1,0 +1,8 @@
+# Core application code and configuration is owned by the IT Club maintainer.
+/app.py                @8bury
+/src/                  @8bury
+/templates/            @8bury
+/static/               @8bury
+/.github/              @8bury
+/.gitignore            @8bury
+/requirements.txt      @8bury
